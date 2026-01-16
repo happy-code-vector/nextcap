@@ -1,0 +1,11 @@
+{
+    "label": "Menubar II",
+    "version": 1.0,
+    "locales": {
+    	"label": {
+    		"root": "Menubar II"
+    	}
+  	},
+    "config": {},
+    "templates": {}
+}
